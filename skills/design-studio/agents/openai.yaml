@@ -3,5 +3,5 @@ interface:
   short_description: "Design UI/UX, données et animations"
   icon_small: "./assets/logo-400.png"
   icon_large: "./assets/logo.svg"
-  brand_color: "#15796D"
+  brand_color: "#C33C26"
   default_prompt: "Utilise $design-studio pour concevoir ou améliorer mon interface et valider le résultat."

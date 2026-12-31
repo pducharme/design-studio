@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/design-studio.svg">
-    <img alt="Design Studio — thoughtful interfaces for coding agents" src="assets/design-studio-light.svg" width="100%">
+    <img alt="Design Studio — the design skill for agents" src="assets/design-studio-light.svg" width="100%">
   </picture>
 </p>
 
@@ -62,7 +62,7 @@ gh skill install pducharme/design-studio design-studio --agent claude-code --sco
 # Replace claude-code with antigravity for Antigravity.
 ```
 
-To inspect the skill beforehand, use `gh skill preview pducharme/design-studio design-studio`. For reproducibility, append `@v0.1.0` to the skill name (first release), or pin an existing commit. The local equivalent is `gh skill install /path/to/design-studio design-studio --from-local --agent codex --scope project`.
+To inspect the skill beforehand, use `gh skill preview pducharme/design-studio design-studio`. For reproducibility, append `@v0.1.1` to the skill name (current release), or pin an existing commit. The local equivalent is `gh skill install /path/to/design-studio design-studio --from-local --agent codex --scope project`.
 
 ### Alternative: Skills CLI
 

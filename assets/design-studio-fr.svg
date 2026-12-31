@@ -1,33 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
-<title id="title">Design Studio</title><desc id="desc">A design workflow for coding agents, with a compact layout, a theme cycle and language controls.</desc>
-<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101b2d"/><stop offset="1" stop-color="#142d36"/></linearGradient><linearGradient id="accent"><stop stop-color="#70d8cf"/><stop offset="1" stop-color="#a4b5ff"/></linearGradient></defs>
-<rect width="1200" height="340" rx="22" fill="url(#bg)"/>
-<g font-family="system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">
-<g transform="translate(51 25) scale(.079)"><defs><linearGradient id="mark-g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#182d41"/><stop offset="1" stop-color="#10212d"/></linearGradient><linearGradient id="mark-d" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#78edda"/><stop offset="1" stop-color="#9aafff"/></linearGradient></defs>
-<rect x="8" y="8" width="496" height="496" rx="118" fill="url(#mark-g)"/>
-<rect x="9.5" y="9.5" width="493" height="493" rx="116.5" fill="none" stroke="#375366" stroke-width="3"/>
-<path d="M120 118H242a138 138 0 0 1 0 276H120z" fill="none" stroke="url(#mark-d)" stroke-width="32" stroke-linejoin="round"/>
-<path d="M181 183h63a73 73 0 1 1 0 146h-63z" fill="#203c4d" stroke="#d9f8f3" stroke-width="14" stroke-linejoin="round"/>
-<path d="M181 229h51v100" fill="none" stroke="#76d8cf" stroke-width="10" stroke-linejoin="round"/>
-<path d="M255 229h39" stroke="#a4b5ff" stroke-width="10" stroke-linecap="round"/>
-<circle cx="401" cy="112" r="13" fill="#a4b5ff"/>
-</g><text x="108" y="51" font-size="14" letter-spacing="2.8" fill="#76d8cf" font-weight="700">SKILL AGENT  /  UI + UX</text>
-<text x="50" y="130" font-size="67" font-weight="750" fill="#f5f7fb">Design Studio</text>
-<text x="55" y="172" font-size="23" fill="#b9c5d8">Des interfaces réfléchies. Natives quand il le faut.</text>
-<path d="M55 201h520" stroke="#63758d" stroke-opacity=".6"/>
-<g fill="#dce8f3" font-size="17" font-weight="600"><text x="55" y="235">13 références</text><text x="250" y="235">3 thèmes</text><text x="376" y="235">2 langues</text></g>
-<g fill="#92a6b8" font-size="15"><text x="55" y="278">Web  /  macOS  /  iOS  /  iPadOS  /  Android</text></g>
-<rect x="694" y="39" width="453" height="262" rx="17" fill="#0d1725" stroke="#455668"/>
-<rect x="709" y="55" width="423" height="40" rx="8" fill="#192639"/>
-<circle cx="729" cy="75" r="4" fill="#76d8cf"/><text x="743" y="80" fill="#dae4f1" font-size="13" font-weight="600">Espace de travail · Démo</text>
-<rect x="1018" y="64" width="58" height="23" rx="5" fill="#293a50"/><text x="1026" y="80" fill="#eef4fa" font-size="12">FR / EN</text>
-<circle cx="1107" cy="75" r="10" fill="#293a50"/><circle cx="1107" cy="75" r="4" fill="#ffdf93"/><path d="M1107 68v-2m0 16v2m7-9h2m-16 0h-2" stroke="#ffdf93" stroke-width="1.5"/>
-<rect x="709" y="108" width="96" height="177" rx="8" fill="#162234"/>
-<g fill="#95aabd"><rect x="723" y="123" width="55" height="7" rx="3.5"/><rect x="723" y="148" width="43" height="7" rx="3.5"/><rect x="723" y="173" width="61" height="7" rx="3.5"/></g>
-<rect x="819" y="108" width="313" height="63" rx="8" fill="#192639"/><text x="836" y="132" fill="#a6b9cb" font-size="11" letter-spacing="1">ACTIVITÉ</text><text x="836" y="155" fill="#f5f7fb" font-size="24" font-weight="700">84%</text>
-<path d="M927 151l26-9 21 4 25-24 23 9 25-12 28 6 38-19" fill="none" stroke="url(#accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="819" y="185" width="313" height="100" rx="8" fill="#162234"/>
-<text x="836" y="209" fill="#dce8f3" font-size="13" font-weight="600">Contrôles qualité</text>
-<g fill="#879cb2"><rect x="836" y="223" width="104" height="7" rx="3.5"/><rect x="836" y="242" width="83" height="7" rx="3.5"/><rect x="836" y="261" width="120" height="7" rx="3.5"/></g>
-<g fill="#70d8cf"><circle cx="1109" cy="227" r="4"/><circle cx="1109" cy="246" r="4"/><circle cx="1109" cy="265" r="4"/></g>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Design Studio</title><desc id="desc">LE SKILL DE DESIGN POUR AGENTS</desc>
+<rect width="1200" height="360" fill="#171815"/>
+<g font-family="Arial,Helvetica, sans-serif">
+<text x="46" y="45" font-size="19" font-weight="700" letter-spacing="2" fill="#F4F0E6">LE SKILL DE DESIGN POUR AGENTS</text>
+<path d="M46 64H1154M46 310H1154M734 64V310" stroke="#5A5B53" stroke-width="1.4"/>
+<text x="40" y="179" font-size="120" font-weight="800" letter-spacing="-6" fill="#F4F0E6">Design</text>
+<text x="40" y="292" font-size="120" font-weight="800" letter-spacing="-6" fill="#F4F0E6">Studio</text>
+</g>
+<g transform="translate(775 -3) scale(.73)"><path fill="#F4F0E6" fill-rule="evenodd" d="M48 112H132C196 112 244 164 244 256S196 400 132 400H48ZM112 176H132C158 176 180 207 180 256S158 336 132 336H112Z"/><path fill="#FF7258" d="M446 112H348C295 112 260 145 260 193C260 240 292 270 340 286L360 293C378 299 390 307 390 321C390 332 381 336 366 336H260V400H366C420 400 454 367 454 321C454 272 423 243 376 228L352 220C334 214 324 207 324 194C324 181 333 176 348 176H446Z"/></g>
+<g font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="600" fill="#F4F0E6">
+<text x="46" y="339">UI / UX</text>
+<text x="1154" y="339" text-anchor="end">WEB · NATIF · ACCESSIBILITÉ</text>
+</g>
+</svg>

@@ -1,18 +1,18 @@
 # Design Studio — Visual identity / Identité visuelle
 
-<p align="center"><img src="skills/design-studio/assets/logo.svg" width="120" alt="Design Studio logo"></p>
+<p align="center"><img src="skills/design-studio/assets/logo.svg" width="120" alt="Design Studio DS monogram"></p>
 
-**Intent / Intention.** A geometric D enclosing a structured interface: a visual shorthand for design direction, hierarchy and craft. The mark is intentionally simple and readable at small sizes.
+**Intent / Intention.** An editorial identity built around a custom DS monogram, a simple rule-based grid and strong typography. One accent, no decorative gradients, shadows, artificial dashboards, or fabricated product metrics. The identity should be recognisable without simulating an app.
 
-| Role / Rôle | Color |
-|---|---|
-| Studio Navy | `#10212D` |
-| Structure | `#182D41` |
-| Mint | `#78EDDA` |
-| Periwinkle | `#A4B5FF` |
-| Light canvas | `#F0F5F8` |
-| Light ink | `#132739` |
+| Role / Rôle | Light / Clair | Dark / Sombre |
+|---|---|---|
+| Surface | `#F4F0E6` | `#171815` |
+| Ink / Texte | `#171815` | `#F4F0E6` |
+| Vermilion / Vermillon | `#C33C26` | `#FF7258` |
+| Structural rule / Filet | `#B7B6AD` | `#5A5B53` |
 
-Use system sans-serif typography; allow generous space around the mark. Use the original logo as a single unit, without gradients or extra shadows added externally. The GitHub banner and workflow diagram have platform-aware light/dark versions and separate FR/EN copy. The logo is available as scalable [SVG](skills/design-studio/assets/logo.svg) and a [400px PNG](skills/design-studio/assets/logo-400.png). All artwork here is original and covered by this repository’s MIT license.
+Use a bold, neutral sans-serif and a regular-weight text face, with ample space. Use the solid mark unchanged. Avoid adding decorative effects. Use the accent sparingly for structure or identity, not as the only way to convey meaning.
 
-For interactive apps, follow the design skill's separate theme/language rules, including the actual single-button theme cycle. GitHub README itself is a static document; it follows GitHub's appearance and provides a bilingual navigation link.
+The banner and process diagram have light/dark variants and independent FR/EN copy. Assets: [SVG monogram](skills/design-studio/assets/logo.svg), [400px icon](skills/design-studio/assets/logo-400.png). All original artwork is covered by the MIT license.
+
+For interactive apps, use the skill's actual theme/language controls. GitHub README is static; it follows GitHub's appearance and provides a bilingual link. Keep essential information in accessible Markdown, not only in images.

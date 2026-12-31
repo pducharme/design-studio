@@ -1,11 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="t">
-<title id="t">Design Studio mark</title>
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#182d41"/><stop offset="1" stop-color="#10212d"/></linearGradient><linearGradient id="d" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#78edda"/><stop offset="1" stop-color="#9aafff"/></linearGradient></defs>
-<rect x="8" y="8" width="496" height="496" rx="118" fill="url(#g)"/>
-<rect x="9.5" y="9.5" width="493" height="493" rx="116.5" fill="none" stroke="#375366" stroke-width="3"/>
-<path d="M120 118H242a138 138 0 0 1 0 276H120z" fill="none" stroke="url(#d)" stroke-width="32" stroke-linejoin="round"/>
-<path d="M181 183h63a73 73 0 1 1 0 146h-63z" fill="#203c4d" stroke="#d9f8f3" stroke-width="14" stroke-linejoin="round"/>
-<path d="M181 229h51v100" fill="none" stroke="#76d8cf" stroke-width="10" stroke-linejoin="round"/>
-<path d="M255 229h39" stroke="#a4b5ff" stroke-width="10" stroke-linecap="round"/>
-<circle cx="401" cy="112" r="13" fill="#a4b5ff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+<title id="title">Design Studio — DS monogram</title>
+<rect width="512" height="512" rx="72" fill="#F4F0E6"/>
+<path fill="#151613" fill-rule="evenodd" d="M48 112H132C196 112 244 164 244 256S196 400 132 400H48ZM112 176H132C158 176 180 207 180 256S158 336 132 336H112Z"/><path fill="#C33C26" d="M446 112H348C295 112 260 145 260 193C260 240 292 270 340 286L360 293C378 299 390 307 390 321C390 332 381 336 366 336H260V400H366C420 400 454 367 454 321C454 272 423 243 376 228L352 220C334 214 324 207 324 194C324 181 333 176 348 176H446Z"/>
 </svg>
